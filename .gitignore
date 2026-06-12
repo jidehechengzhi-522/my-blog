@@ -1,6 +1,11 @@
 ﻿node_modules/
 blog.db
+blog.db-shm
+blog.db-wal
 *.db-journal
 *.db-wal
 .env
 .DS_Store
+.playwright-cli/
+src/
+server.js
