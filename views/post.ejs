@@ -1,0 +1,15 @@
+﻿<article class="post-full">
+  <div class="post-header">
+    <h1><%= post.title %></h1>
+    <div class="post-meta">
+      <span><%= formatDate(post.created_at) %></span>
+      <% (post.tags || '').split(',').filter(Boolean).forEach(function(tag) { %>
+        <span class="tag"><%= tag.trim() %></span>
+      <% }) %>
+    </div>
+  </div>
+  <div class="post-content">
+    <%- post.htmlContent %>
+  </div>
+  <a href="/blog" class="btn btn-outline back-link">← 返回博客列表</a>
+</article>

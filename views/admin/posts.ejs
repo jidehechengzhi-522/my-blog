@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理后台 - 文章</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav-bar">
+      <a href="/" class="logo">&lt;DevBlog /&gt;</a>
+      <div class="nav-links" id="navLinks">
+        <a href="/">网站首页</a>
+        <a href="/admin">仪表盘</a>
+        <a href="/admin/posts">文章</a>
+        <a href="/admin/projects">项目</a>
+        <a href="/admin/messages">留言</a>
+        <a href="/admin/logout">退出</a>
+      </div>
+      <button class="mobile-menu-btn" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header" style="display:flex; justify-content:space-between; align-items:center;">
+      <div>
+        <h1>文章管理</h1>
+        <p>共 <%= posts.length %> 篇文章</p>
+      </div>
+      <a href="/admin/posts/new" class="btn btn-primary">写新文章</a>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr><th>标题</th><th>标签</th><th>状态</th><th>日期</th><th>操作</th></tr>
+      </thead>
+      <tbody>
+        <% posts.forEach(function(p) { %>
+          <tr>
+            <td><%= p.title %></td>
+            <td><%= p.tags %></td>
+            <td><span class="status <%= p.published ? 'published' : 'draft' %>"><%= p.published ? '已发布' : '草稿' %></span></td>
+            <td><%= formatDate(p.created_at) %></td>
+            <td class="actions-cell">
+              <a href="/admin/posts/edit/<%= p.id %>" class="btn-small">编辑</a>
+              <form action="/admin/posts/delete/<%= p.id %>" method="POST" style="display:inline;" onsubmit="return confirm('确定删除？')">
+                <button type="submit" class="btn-small btn-danger">删除</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 My Blog.</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= typeof title !== 'undefined' ? title : '我的个人博客' %></title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav-bar">
+      <a href="/" class="logo">&lt;DevBlog /&gt;</a>
+      <div class="nav-links" id="navLinks">
+        <a href="/">首页</a>
+        <a href="/blog">博客</a>
+        <a href="/projects">项目</a>
+        <a href="/contact">联系我</a>
+        <% if (typeof user !== 'undefined' && user) { %>
+          <a href="/admin" class="nav-admin">管理</a>
+          <a href="/admin/logout">退出</a>
+        <% } %>
+      </div>
+      <button class="mobile-menu-btn" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <%- body %>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 My Blog. Built with Node.js & Express.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

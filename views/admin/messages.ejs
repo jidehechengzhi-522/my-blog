@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理后台 - 留言</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav-bar">
+      <a href="/" class="logo">&lt;DevBlog /&gt;</a>
+      <div class="nav-links" id="navLinks">
+        <a href="/">网站首页</a>
+        <a href="/admin">仪表盘</a>
+        <a href="/admin/posts">文章</a>
+        <a href="/admin/projects">项目</a>
+        <a href="/admin/messages">留言</a>
+        <a href="/admin/logout">退出</a>
+      </div>
+      <button class="mobile-menu-btn" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>留言管理</h1>
+      <p>共 <%= messages.length %> 条留言</p>
+    </div>
+
+    <div class="messages-list">
+      <% messages.forEach(function(m) { %>
+        <div class="message-card">
+          <div class="message-header">
+            <strong><%= m.name %></strong>
+            <span><%= m.email %></span>
+            <span class="message-date"><%= formatDate(m.created_at) %></span>
+          </div>
+          <p class="message-body"><%= m.message %></p>
+          <form action="/admin/messages/delete/<%= m.id %>" method="POST">
+            <button type="submit" class="btn-small btn-danger">删除</button>
+          </form>
+        </div>
+      <% }) %>
+      <% if (messages.length === 0) { %>
+        <p style="color: #888;">暂无留言</p>
+      <% } %>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 My Blog.</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

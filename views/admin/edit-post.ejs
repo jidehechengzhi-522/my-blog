@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= post ? '编辑文章' : '写新文章' %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav-bar">
+      <a href="/" class="logo">&lt;DevBlog /&gt;</a>
+      <div class="nav-links" id="navLinks">
+        <a href="/">网站首页</a>
+        <a href="/admin">仪表盘</a>
+        <a href="/admin/posts">文章</a>
+        <a href="/admin/projects">项目</a>
+        <a href="/admin/messages">留言</a>
+        <a href="/admin/logout">退出</a>
+      </div>
+      <button class="mobile-menu-btn" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header">
+      <h1><%= post ? '编辑文章' : '写新文章' %></h1>
+    </div>
+
+    <form action="/admin/posts/save" method="POST" class="post-form">
+      <% if (post) { %><input type="hidden" name="id" value="<%= post.id %>"><% } %>
+
+      <div class="form-group">
+        <label for="title">标题</label>
+        <input type="text" id="title" name="title" value="<%= post ? post.title : '' %>" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="slug">URL 别名（留空自动生成）</label>
+          <input type="text" id="slug" name="slug" value="<%= post ? post.slug : '' %>">
+        </div>
+        <div class="form-group">
+          <label for="tags">标签（逗号分隔）</label>
+          <input type="text" id="tags" name="tags" value="<%= post ? post.tags : '' %>">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="summary">摘要</label>
+        <textarea id="summary" name="summary" rows="2"><%= post ? post.summary : '' %></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="content">内容（支持 Markdown）</label>
+        <textarea id="content" name="content" rows="20" required><%= post ? post.content : '' %></textarea>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <label>
+          <input type="checkbox" name="published" value="1" <%= post && post.published ? 'checked' : '' %>>
+          发布
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">保存</button>
+        <a href="/admin/posts" class="btn btn-outline">取消</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 My Blog.</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

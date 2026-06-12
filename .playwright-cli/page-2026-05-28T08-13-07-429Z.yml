@@ -1,0 +1,104 @@
+- generic [ref=e6]:
+  - generic [ref=e7]:
+    - link [ref=e8] [cursor=pointer]:
+      - /url: javascript:history.back(-1);
+    - generic [ref=e11]: 本刊内找到3篇文章
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - link [ref=e15] [cursor=pointer]:
+        - /url: javascript:history.back(-1);
+      - generic [ref=e16]:
+        - textbox [ref=e17]: 基于STM32的智能系统
+        - generic [ref=e18]: 3篇
+      - generic [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]: 搜索
+        - link [ref=e21] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Analyze/Index?key=基于STM32的智能系统&database=&fieldType=101&articleType=0
+    - generic [ref=e22]:
+      - generic [ref=e23]: 文献
+      - link "期刊" [ref=e24] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/web/Journal/Search?kw=基于STM32的智能系统
+      - link "图书" [ref=e25] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/web/XinKeBook/Search?kw=基于STM32的智能系统
+      - link "工具书" [ref=e26] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/node/dict/Search?kw=基于STM32的智能系统
+  - generic [ref=e27]:
+    - generic [ref=e28] [cursor=pointer]:
+      - text: 主题
+      - img [ref=e29]
+    - generic [ref=e30] [cursor=pointer]:
+      - text: 相关度
+      - img [ref=e31]
+    - generic [ref=e32] [cursor=pointer]:
+      - text: 全部类型
+      - img [ref=e33]
+    - generic [ref=e34] [cursor=pointer]:
+      - text: 时间
+      - img [ref=e35]
+    - img [ref=e38] [cursor=pointer]
+  - generic [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - link "基于STM32的语音识别机械手智能系统设计 吴云龙 程武山 设计了一种基于STM32F429语音识别的四自由度机械手智能控制系统,该控制系统是通过语音控制下降、抓取、上升、放下等功能。控制部分主要以STM32F429作为... 单片机与嵌入式系统应用 2020年01期" [ref=e43] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/DPJY202001012.html
+          - generic [ref=e44]: 基于STM32的语音识别机械手智能系统设计
+          - generic [ref=e45]: 吴云龙 程武山
+          - generic [ref=e46]: 设计了一种基于STM32F429语音识别的四自由度机械手智能控制系统,该控制系统是通过语音控制下降、抓取、上升、放下等功能。控制部分主要以STM32F429作为...
+          - generic [ref=e47]: 单片机与嵌入式系统应用 2020年01期
+        - link "下载:1061 引用:8" [ref=e48] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e49]:
+        - link "基于STM32与LORA通信的富硒茶园雾灌监测与远程灌溉控制智能系统 蔡绍博 程水源 张威威 夏志波 本文将实现一种基于STM32与LORA通信的富硒茶园雾灌监测与远程灌溉控制智能系统。终端节点以STM32单片机为核心，进行富硒茶园的雾灌监测和灌溉控制，终... 福建茶叶 2022年04期" [ref=e50] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/FJCA202204015.html
+          - generic [ref=e51]: 基于STM32与LORA通信的富硒茶园雾灌监测与远程灌溉控制智能系统
+          - generic [ref=e52]: 蔡绍博 程水源 张威威 夏志波
+          - generic [ref=e53]: 本文将实现一种基于STM32与LORA通信的富硒茶园雾灌监测与远程灌溉控制智能系统。终端节点以STM32单片机为核心，进行富硒茶园的雾灌监测和灌溉控制，终...
+          - generic [ref=e54]: 福建茶叶 2022年04期
+        - link "下载:916 引用:6" [ref=e55] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e56]:
+        - link "基于互联网+的出租车司机绩效考评系统 刘鹏 武欣悦 谢孟晨 基于互联网技术与STM32单片机实现设计一款对出租车司机的考评系统。系统由STM32最小系统、WIFI网络通信模块、三轴传感器、烟雾传感器、乙醇传感器等组... 数字技术与应用 2018年06期" [ref=e57] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/SZJT201806104.html
+          - generic [ref=e58]: 基于互联网+的出租车司机绩效考评系统
+          - generic [ref=e59]: 刘鹏 武欣悦 谢孟晨
+          - generic [ref=e60]: 基于互联网技术与STM32单片机实现设计一款对出租车司机的考评系统。系统由STM32最小系统、WIFI网络通信模块、三轴传感器、烟雾传感器、乙醇传感器等组...
+          - generic [ref=e61]: 数字技术与应用 2018年06期
+        - link "下载:132 引用:0" [ref=e62] [cursor=pointer]:
+          - /url: javascript:void(0);
+    - text: 
+    - generic [ref=e63]: 全部加载完毕
+  - text:        
+  - generic [ref=e64]:
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67] [cursor=pointer]: 登录
+        - link "注册" [ref=e68] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/usercenter/passport/register?returnurl=
+      - link "充值" [ref=e69] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/payment
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - link "文献" [ref=e72] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web
+        - link "期刊" [ref=e73] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Channel/
+        - link "工具书" [ref=e74] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/node/dict/
+        - link "图书" [ref=e75] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/XinKeBook/Channel/
+      - generic [ref=e76]:
+        - link "首页" [ref=e77] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web
+        - link "搜索" [ref=e78] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Home/Search/
+        - link "客户端" [ref=e79] [cursor=pointer]:
+          - /url: //wap.cnki.net/appdownload.html
+        - link "充值" [ref=e80] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/payment
+        - link "帮助" [ref=e81] [cursor=pointer]:
+          - /url: https://wap.cnki.net/clienthelp.html
+      - generic [ref=e82]:
+        - text: 违法和不良信息举报电话：400-062-8866
+        - text: 举报邮箱：jubao@cnki.net
+      - generic [ref=e83]: ©2026中国知网(CNKI)
+      - generic [ref=e84]: 互联网宗教信息服务许可证：京（2022）0000115

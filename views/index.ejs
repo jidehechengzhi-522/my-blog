@@ -1,0 +1,65 @@
+﻿<section class="hero">
+  <div class="hero-content">
+    <div class="hero-avatar">
+      <div class="avatar-placeholder">你的照片</div>
+    </div>
+    <h1>你好，我是 <span class="highlight">你的名字</span></h1>
+    <p class="hero-subtitle">电子信息科学与技术 · 27届 · 求职实习生</p>
+    <p class="hero-desc">热爱技术，正在学习 Web 开发、嵌入式系统与算法。这个博客记录了我和代码一起成长的旅程。</p>
+    <div class="hero-actions">
+      <a href="/blog" class="btn btn-primary">阅读博客</a>
+      <a href="/projects" class="btn btn-outline">查看项目</a>
+      <a href="/contact" class="btn btn-outline">联系我</a>
+    </div>
+    <div class="hero-skills">
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">Node.js</span>
+      <span class="skill-tag">C / C++</span>
+      <span class="skill-tag">数据结构</span>
+      <span class="skill-tag">计算机网络</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">最新博客</h2>
+  <div class="post-grid">
+    <% posts.forEach(function(post) { %>
+      <a href="/blog/<%= post.slug %>" class="post-card">
+        <h3><%= post.title %></h3>
+        <p class="post-meta"><%= formatDate(post.created_at) %></p>
+        <p class="post-summary"><%= post.summary %></p>
+        <div class="post-tags">
+          <% (post.tags || '').split(',').filter(Boolean).forEach(function(tag) { %>
+            <span class="tag"><%= tag.trim() %></span>
+          <% }) %>
+        </div>
+      </a>
+    <% }) %>
+  </div>
+  <div class="section-footer">
+    <a href="/blog" class="btn btn-outline">查看全部文章 →</a>
+  </div>
+</section>
+
+<section class="section alt-bg">
+  <h2 class="section-title">我的项目</h2>
+  <div class="project-grid">
+    <% projects.forEach(function(proj) { %>
+      <div class="project-card">
+        <h3><%= proj.title %></h3>
+        <p><%= proj.description %></p>
+        <div class="project-tech">
+          <% (proj.tech_stack || '').split(',').filter(Boolean).forEach(function(t) { %>
+            <span class="tech-tag"><%= t.trim() %></span>
+          <% }) %>
+        </div>
+        <div class="project-links">
+          <% if (proj.url) { %><a href="<%= proj.url %>" target="_blank" class="project-link">在线预览</a><% } %>
+          <% if (proj.github_url) { %><a href="<%= proj.github_url %>" target="_blank" class="project-link">GitHub</a><% } %>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+</section>

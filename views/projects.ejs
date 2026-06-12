@@ -1,0 +1,22 @@
+﻿<div class="page-header">
+  <h1>项目</h1>
+  <p>我做过的一些东西</p>
+</div>
+
+<div class="project-grid full-width">
+  <% projects.forEach(function(proj) { %>
+    <div class="project-card">
+      <h3><%= proj.title %></h3>
+      <p><%= proj.description %></p>
+      <div class="project-tech">
+        <% (proj.tech_stack || '').split(',').filter(Boolean).forEach(function(t) { %>
+          <span class="tech-tag"><%= t.trim() %></span>
+        <% }) %>
+      </div>
+      <div class="project-links">
+        <% if (proj.url) { %><a href="<%= proj.url %>" target="_blank" class="project-link">在线预览</a><% } %>
+        <% if (proj.github_url) { %><a href="<%= proj.github_url %>" target="_blank" class="project-link">GitHub</a><% } %>
+      </div>
+    </div>
+  <% }) %>
+</div>

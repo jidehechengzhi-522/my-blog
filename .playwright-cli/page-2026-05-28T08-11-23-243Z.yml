@@ -1,0 +1,747 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "×" [ref=e3] [cursor=pointer]:
+      - /url: javascript:void(0);
+    - list [ref=e4]:
+      - listitem [ref=e5]:
+        - link [ref=e6] [cursor=pointer]:
+          - /url: https://au.cnki.net/author/home
+          - img [ref=e7]
+    - list [ref=e8]:
+      - listitem [ref=e9] [cursor=pointer]: "0"
+      - listitem [ref=e10] [cursor=pointer]: "1"
+      - listitem [ref=e11] [cursor=pointer]: "2"
+      - listitem [ref=e12] [cursor=pointer]: "3"
+      - listitem [ref=e13] [cursor=pointer]: "4"
+  - generic [ref=e14]:
+    - banner [ref=e16]:
+      - generic [ref=e17]:
+        - generic:
+          - list [ref=e19]:
+            - listitem [ref=e20]
+            - listitem [ref=e22]:
+              - link "手机版" [ref=e23] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e24]:
+              - link "读者服务" [ref=e25] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e26]:
+              - link "作者服务" [ref=e27] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e28]:
+              - link "出版服务" [ref=e29] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e30]:
+              - link "产品解决方案" [ref=e31] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e32]:
+              - link "学术评价" [ref=e33] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e34]:
+              - link "联系我们" [ref=e35] [cursor=pointer]:
+                - /url: https://www.cnki.net/subpages/contactus.html
+            - listitem [ref=e36]:
+              - link "帮助" [ref=e37] [cursor=pointer]:
+                - /url: https://service.cnki.net/
+          - list [ref=e39]:
+            - listitem [ref=e40]:
+              - link "旧版入口" [ref=e41] [cursor=pointer]:
+                - /url: https://www.cnki.net/old/
+            - listitem [ref=e42]:
+              - link "充值" [ref=e43] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - text: 充值
+            - listitem [ref=e44]:
+              - link "会员" [ref=e45] [cursor=pointer]:
+                - /url: https://mall.cnki.net/user/user.html
+    - generic [ref=e46]:
+      - img "CNKI" [ref=e48]
+      - list [ref=e49]:
+        - listitem [ref=e50] [cursor=pointer]: 检 索
+        - listitem [ref=e51] [cursor=pointer]: CNKI AI
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - generic [ref=e55] [cursor=pointer]:
+            - text: 主题
+            - generic [ref=e56]: ▼
+          - textbox "中文文献、外文文献" [active] [ref=e58]
+          - generic:
+            - generic [ref=e59] [cursor=pointer]: 检索
+            - generic [ref=e61]:
+              - link [ref=e62] [cursor=pointer]:
+                - /url: javascript:;
+              - link [ref=e64] [cursor=pointer]:
+                - /url: javascript:void(0);
+              - link [ref=e67] [cursor=pointer]:
+                - /url: javascript:void(0);
+              - link [ref=e70] [cursor=pointer]:
+                - /url: javascript:void(0);
+        - generic [ref=e72]:
+          - link "高级检索 >" [ref=e73] [cursor=pointer]:
+            - /url: https://kns.cnki.net/starter/advanced
+          - link "出版物检索 >" [ref=e74] [cursor=pointer]:
+            - /url: https://navi.cnki.net/knavi
+          - link "增强检索" [ref=e75] [cursor=pointer]:
+            - /url: https://ai.cnki.net/aisearch
+        - generic [ref=e76]:
+          - list [ref=e77]:
+            - listitem [ref=e78]:
+              - link "学术期刊" [ref=e80] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/category/journal
+            - listitem [ref=e81]:
+              - link "学位论文" [ref=e83] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/category/dissertation
+            - listitem [ref=e84]:
+              - link "会议" [ref=e86] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/category/conference
+            - listitem [ref=e87]:
+              - link "报纸" [ref=e89] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/ccnd
+            - listitem [ref=e90]:
+              - link "年鉴" [ref=e92] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/cyfd
+            - listitem [ref=e93]:
+              - link "专利" [ref=e95] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/category/patent
+            - listitem [ref=e96]:
+              - link "标准" [ref=e98] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/category/standard
+            - listitem [ref=e99]:
+              - link "成果" [ref=e101] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/category/achievements
+            - listitem [ref=e102]:
+              - link "学术辑刊" [ref=e104] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/ccjd
+            - listitem [ref=e105]:
+              - link "图书" [ref=e107] [cursor=pointer]:
+                - /url: https://kns.cnki.net/res/category/book
+            - listitem [ref=e108]:
+              - link "文库" [ref=e110] [cursor=pointer]:
+                - /url: https://wenku.cnki.net
+            - listitem [ref=e111]:
+              - link "法律法规" [ref=e113] [cursor=pointer]:
+                - /url: https://lawpro.cnki.net/inds/advsearch?ES8LPH01Aw4ZFCVwCvh5Kn4zqnJ1PxwCGGUiOoNlycTCTXEH1Z7bvSTxfXxCacnkimmd2FMsOWGI8LvFnvyH19rs2DytdIIrUOL6ott
+          - list [ref=e114]:
+            - listitem [ref=e115]:
+              - link "工具书" [ref=e116] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e117]
+                - text: 工具书
+            - listitem [ref=e118]:
+              - link "中国引文库" [ref=e119] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e120]
+                - text: 中国引文库
+            - listitem [ref=e121]:
+              - link "学术图片" [ref=e122] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e123]
+                - text: 学术图片
+            - listitem [ref=e124]:
+              - link "学术视频" [ref=e125] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e126]
+                - text: 学术视频
+            - listitem [ref=e127]:
+              - link "音频" [ref=e128] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e129]
+                - text: 音频
+            - listitem [ref=e130]:
+              - link "统计数据" [ref=e131] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e132]
+                - text: 统计数据
+              - superscript [ref=e133] [cursor=pointer]: AI知数
+            - listitem [ref=e134]:
+              - link "政府文件" [ref=e135] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e136]
+                - text: 政府文件
+            - listitem [ref=e137]:
+              - link "科技报告" [ref=e138] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e139]
+                - text: 科技报告
+            - listitem [ref=e140]:
+              - link "OA" [ref=e141] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - emphasis [ref=e142]
+                - text: OA
+    - generic [ref=e143]:
+      - generic "设置" [ref=e144] [cursor=pointer]
+      - list [ref=e147]:
+        - listitem [ref=e148]:
+          - link "CNKI AI" [ref=e149] [cursor=pointer]:
+            - /url: https://ai.cnki.net
+            - emphasis [ref=e150]
+            - text: CNKI AI
+        - listitem [ref=e151]:
+          - link "AI深度研究" [ref=e152] [cursor=pointer]:
+            - /url: https://ai.cnki.net/deepresearch
+            - emphasis [ref=e153]
+            - text: AI深度研究
+        - listitem [ref=e154]:
+          - link "文献计量" [ref=e155] [cursor=pointer]:
+            - /url: https://ai.cnki.net/wxjl
+            - emphasis [ref=e156]
+            - text: 文献计量
+        - listitem [ref=e157]:
+          - link "个人查重" [ref=e158] [cursor=pointer]:
+            - /url: https://cx.cnki.net
+            - emphasis [ref=e159]
+            - text: 个人查重
+        - listitem [ref=e160]:
+          - link "AIGC检测" [ref=e161] [cursor=pointer]:
+            - /url: https://cx.cnki.net/aigc
+            - emphasis [ref=e162]
+            - text: AIGC检测
+        - listitem [ref=e163]:
+          - link "科研诚信" [ref=e164] [cursor=pointer]:
+            - /url: https://check.cnki.net
+            - emphasis [ref=e165]
+            - text: 科研诚信
+        - listitem [ref=e166]:
+          - link "知网研学" [ref=e167] [cursor=pointer]:
+            - /url: https://x.cnki.net
+            - emphasis [ref=e168]
+            - text: 知网研学
+        - listitem [ref=e169]:
+          - link "知网书店" [ref=e170] [cursor=pointer]:
+            - /url: https://book.cnki.net/
+            - emphasis [ref=e171]
+            - text: 知网书店
+        - listitem [ref=e172]:
+          - link "知网文库" [ref=e173] [cursor=pointer]:
+            - /url: https://wenku.cnki.net
+            - emphasis [ref=e174]
+            - text: 知网文库
+        - listitem [ref=e175]:
+          - link "我要投稿" [ref=e176] [cursor=pointer]:
+            - /url: https://xztg.cnki.net/
+            - emphasis [ref=e177]
+            - text: 我要投稿
+        - listitem [ref=e178]:
+          - link "翻译助手" [ref=e179] [cursor=pointer]:
+            - /url: https://dict.cnki.net
+            - emphasis [ref=e180]
+            - text: 翻译助手
+        - listitem [ref=e181]:
+          - link "智能排版" [ref=e182] [cursor=pointer]:
+            - /url: https://author.cnki.net/
+            - emphasis [ref=e183]
+            - text: 智能排版
+        - listitem [ref=e184]:
+          - link "智能写作" [ref=e185] [cursor=pointer]:
+            - /url: https://aidoc.cnki.net/
+            - emphasis [ref=e186]
+            - text: 智能写作
+        - listitem [ref=e187]:
+          - link "作者服务" [ref=e188] [cursor=pointer]:
+            - /url: https://au.cnki.net/author/workbench/homePage
+            - emphasis [ref=e189]
+            - text: 作者服务
+        - listitem [ref=e190] [cursor=pointer]: 更多
+    - generic [ref=e192]:
+      - generic [ref=e193]: 网络首发
+      - generic [ref=e194]: 36分钟前
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - text: 自然科学
+          - generic [ref=e199] [cursor=pointer]: 换一换
+        - list [ref=e202]:
+          - listitem [ref=e203]:
+            - link "1":
+              - /url: javascript:;
+              - generic [ref=e204] [cursor=pointer]: "1"
+            - paragraph [ref=e205]:
+              - link:
+                - /url: javascript:;
+              - link "段嘉琪" [ref=e206] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sOMPBghHOvUvDYix2fhkh2LAHXD0kJ2yHTH_VOCQ7cEGjjQWOCSmHUZHY7oJZZhKZLTL2cWrwYqvVSBf5tNtq9omWBAIFDfMWXyeLMBC8zu_LLS1KCCdwdvx&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "空间高精度抓捕手爪优化设计与试验研究" [ref=e208] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sOMpv4znJJ23yVjm_bfxOPmwm3PkYgRlZESvZ1ojQUaMHYkwauPRXbtol2y_Krqm5YP8T2LLBt7EhVgPDfXFKyzPAeeHyEflmPmabnBFKceni6FHFDUQT8D0zt87xBEN5tn9GQWl_KyVCoWQ1rW0yVP5F6YRNzsh2ShnPfE1PYQbLw==&uniplatform=NZKPT&language=CHS
+          - listitem [ref=e209]:
+            - link "2":
+              - /url: javascript:;
+              - generic [ref=e210] [cursor=pointer]: "2"
+            - paragraph [ref=e211]:
+              - link:
+                - /url: javascript:;
+              - link "胡峰" [ref=e212] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sOMpv4znJJ23yWfLNotIwiQeoKv2-D23o02IZ8k0KY0y1ViNeq4-ddcBfFLQGGFmvCcx1qPyRD6ZDmQYeci5p5LrNuPOF-3EVzkA-19STyIrZw==&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "筑牢“由虚入实”的数据基石：具身智能真机数据集的理论与实践" [ref=e214] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sOMpv4znJJ23yVjm_bfxOPmwm3PkYgRlZESVJGRu_hz6OHQ4pWsMKm-mtjgQgmN6tf3V2wxMi7OWNjhl8wXU_2HEO1xmhbKwn_FuuB9GlluRZPcYk_fAuFWT9Vs2Em3-kQU12FXgEag4OeR1WODyxp7d61PsOXPmI5qDwIwaSgfpVA==&uniplatform=NZKPT&language=CHS
+          - listitem [ref=e215]:
+            - link "3":
+              - /url: javascript:;
+              - generic [ref=e216] [cursor=pointer]: "3"
+            - paragraph [ref=e217]:
+              - link:
+                - /url: javascript:;
+              - link "王丽" [ref=e218] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sONTnrQFDp8Fi6Excyzb_oE0CADTEOhfQ9yG5JPvpIB98CteYUM1zmYSCcrVoF0XgyHU0tmQQ17y3FOeHsOD7qAuIuge_rFFE5IVLD1FGa6yEw==&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "苗药头花蓼对锰的累积特性及药用安全性评估" [ref=e220] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sONTnrQFDp8Fi7MxpVBxRcglFzXZpN_urA4lAKxsqo6K1b_u5gWocXw0a_A8nryGVm9LNTULYq_zm0QLVa8rcVWYJH2mJET_IgqAjb5U_di7S_BjTJi38ZElXdq_cVomAbrsUHJWHbc8NCxRBm0_I8Llrlf0KddaMfm7ka60tmvO2A==&uniplatform=NZKPT&language=CHS
+      - generic [ref=e221]:
+        - generic [ref=e222]:
+          - text: 思想理论
+          - generic [ref=e224] [cursor=pointer]: 换一换
+        - list [ref=e227]:
+          - listitem [ref=e228]:
+            - link "1":
+              - /url: javascript:;
+              - generic [ref=e229] [cursor=pointer]: "1"
+            - paragraph [ref=e230]:
+              - link:
+                - /url: javascript:;
+              - link "朱萍" [ref=e231] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sOP3jEA1yMxpdBrYQVkoqUCydrKoH9ux4w_Uo_WqaVQZVI5VGZSGORn9T-bqbePN8b_3MDvg8tM1y-DaTy4ZhB1WFlqxTHSMTqK_-TR6_CkVQQ==&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "新时代国企职工思政教育的功能再定位与实践突破" [ref=e233] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sOP3jEA1yMxpdIvAmE30auYqyXPzFIJJramEafzvY8rb_4SAPjV5_2MguWRfpfue6zRynNFqvt_dvPEr1TuJMgO_UhAiOItF57SDx_upB5fTDNhIBn0gPA9u7CvHguRDDHjDZR72iWUtf1gaRe1aHUAWprvKDsGU2rSqMuTCmBvWIA==&uniplatform=NZKPT&language=CHS
+          - listitem [ref=e234]:
+            - link "2":
+              - /url: javascript:;
+              - generic [ref=e235] [cursor=pointer]: "2"
+            - paragraph [ref=e236]:
+              - link:
+                - /url: javascript:;
+              - link "李傲挺" [ref=e237] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sOPSW558ICqdUsKcZBZ714vX8MYVNTJv8vXnrSvmnAkOy8TAIcbe5AhY7YPHnF0iinkwfxcs62hmVlq_9INnsxRfNEPAjiYyoucQ8B9uP90HywYXEwP_Lbcy&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "马克思自然观的“两次递进”及其整体性" [ref=e239] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sOPSW558ICqdUqSJxNfICrOfHlYXVe1PcobEUfhpkkfFkcjgyHXVg4s3pB4ggVsKnIq79h2hPqRQ5Y-mIwYxqUN6gmdi0vNdNuKrgpJCq6gXmMc74mP-M-tc9Qi8yvsug0izN4RFyrCqZtbCwswKEFm3_ASl2C6I2_hFGowihOH31g==&uniplatform=NZKPT&language=CHS
+          - listitem [ref=e240]:
+            - link "3":
+              - /url: javascript:;
+              - generic [ref=e241] [cursor=pointer]: "3"
+            - paragraph [ref=e242]:
+              - link:
+                - /url: javascript:;
+              - link "刘爱玲" [ref=e243] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sOPSW558ICqdUsKcZBZ714vX1eZ2zSvP_OKPpqtCgGyzO_MB8Rexqo_WdkE94ut9aN07NG_8IJIJPUbR4q8xLEnMG8tZlXkn9_j2G7InnfR44DwhTBISmWzx&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "西柏坡精神的时代价值探析" [ref=e245] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sOPSW558ICqdUqSJxNfICrOfHlYXVe1PcoauJpdSe8WPfzc4_zQ1kfCt6CyRwCyqcKJjGJrsYOd5THZ4sJVyV0dwKoRH6fHG5g1ELtH3HLUM_EH2kcLF_NmFHM2CTZC3S3M6fDMSaM_tYveg8qfiuEDReZjbipdS_l2UCdtGreTV8w==&uniplatform=NZKPT&language=CHS
+      - generic [ref=e246]:
+        - generic [ref=e247]:
+          - text: 人文社科
+          - generic [ref=e249] [cursor=pointer]: 换一换
+        - list [ref=e252]:
+          - listitem [ref=e253]:
+            - link "1":
+              - /url: javascript:;
+              - generic [ref=e254] [cursor=pointer]: "1"
+            - paragraph [ref=e255]:
+              - link:
+                - /url: javascript:;
+              - link "方溪" [ref=e256] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sONTw7h8w9lWRagM7qm8Pv3qxqUDQtxuqPfkplO6bwTyXDcdkG_MafaqV84TKnXhzbEwFb01qdZg73veSTMQ4EGWri8Fd52RQsk9dzzZZvTn3A==&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "为何不再受欢迎？强势酒店品牌资产的形成、衰退与恢复路径研究————基于动态构型视角" [ref=e258] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sONTw7h8w9lWRfJRN9mJb2U8UCFALB5VG_y3VPrfeSetDHok10jRDYa8wQ56uLOMuvMU_5h8SLnEJXtNxrPYCPJtUsN6LZ23GnOqvPuEm8Ar9xR-PxrgaM58LWCSdFDNRbWkyqa51ew7RkeHIi60P0fuFsZv7Lw32UOlo1aDVwJCZg==&uniplatform=NZKPT&language=CHS
+          - listitem [ref=e259]:
+            - link "2":
+              - /url: javascript:;
+              - generic [ref=e260] [cursor=pointer]: "2"
+            - paragraph [ref=e261]:
+              - link:
+                - /url: javascript:;
+              - link "毋文" [ref=e262] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sONGl58mb0RzJp-zIGM0qbfKKxvRMEAYiDAchh6dNBXwd2VO3MsSNjwYDI3Q_S9_GakRbIBiD9iSDeOab0ANsr_TIeEKXeMSjbkJMTcCmOyXQA==&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "论食品安全监管中的内部报告奖励机制" [ref=e264] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sONGl58mb0RzJi9u97lh9JO2pe2SrbAmvFNQ9HB998FJp1T28WrjIEdYuYtry7sbmMK9nxrs9qDBl89FtpW9zU4nUt6462YavSU4W2Eh5V3O7uPIGFNRzeyi1CNah7J8C4Szb1HrkM6X8L3GPhbhnN2_WjblavvmwilBN9tH1Qbe8Q==&uniplatform=NZKPT&language=CHS
+          - listitem [ref=e265]:
+            - link "3":
+              - /url: javascript:;
+              - generic [ref=e266] [cursor=pointer]: "3"
+            - paragraph [ref=e267]:
+              - link:
+                - /url: javascript:;
+              - link "李宝珠" [ref=e268] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/author/detail?v=kn2pS460sONGl58mb0RzJp-zIGM0qbfK8RFg1ldvGa9BOGZBfRiRipVblJjaVfltB_MoWZr4B9WtB-yD7K30acmr8o9Cxz_ucD-j3zz4McwXeCBPfi5pA_Mjs8-bKL7b&uniplatform=NZKPT&language=CHS
+              - text: ：
+              - link "低碳物流对经济高质量发展的影响机制研究" [ref=e270] [cursor=pointer]:
+                - /url: https://kns.cnki.net/kcms2/article/abstract?v=kn2pS460sONGl58mb0RzJi9u97lh9JO2pe2SrbAmvFNSWSmj00h2Yxn-Y_bBNG9M4PGyrBf24_5D1CBjqinRNaQpplOhkaPmI4dbWlWxrOufXbK4SGq-0Anv67nQhgCIjRp6Z-Rvj1fldTPDM-DEgz--3nPnWhIQF_NZ1Y4G5RkEjLhEKra9Vw==&uniplatform=NZKPT&language=CHS
+    - generic [ref=e272]:
+      - generic [ref=e273]:
+        - generic [ref=e274]: 下载热榜
+        - generic:
+          - generic [ref=e277]: 全部 自然科学 社会科学 哲学与人文科学
+          - generic [ref=e279]:
+            - generic [ref=e280] [cursor=pointer]: 周
+            - generic [ref=e281] [cursor=pointer]: 月
+        - list [ref=e282]:
+          - listitem [ref=e283]:
+            - generic [ref=e284]: "1"
+            - link "基于STM32单片机的低功耗授时单元设计" [ref=e286] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=04d7025d62a8bba1e8da1071ae59ce2720894d49277826cc83efb04a008898a8747882fb9381793698bec00f2bdc0b9b2de180b56d44741b22001e01a2ff51aa76ce985407e9df4d99982889b17e5a2aa1971f45e58a4b312c8b804360545ab2c0bd9272980eb471d099e0d476166b272aec8cf6bd4f764fe98f5d63c38d1385d2fe807f09c012fbca53eb34cbd483b2813523e4a9f234f8675cb6b14f881d4373131b9da6371c46896d7e2110927c94a72e950fed7aefd6c484105ed9fd014aa604a26e4a7da66b0382455ed839d4915988259323c2fb59f06c1bc3a5
+            - link "王士威" [ref=e288] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=na&range=0&id=04c066fc8a51c768b4c98ed7a240e11bbd6279d1ad0e2acb42c57365694cb91fbb1154c932b419372c709d6d1179dbedf77e31e51c266e0ddedff3d9f1d048ece5075d276468a21daca1658a0c0c8c97c8a945d232e6b51f79ef7abc3910dc1d87bfdbb189cf7c87ae50b95ff730aea0622bafdf918b2a6c3ea903d207ae9960ec4be93cfa5df1133577672074031a5d38b4271c725159c7d71893d860465a8ea5d7669432b3d0440f3ed2967deb3e06ec15cea8fb3185b1528a9011a4772838486ed3ef19efe1a5
+            - link "防灾科技学院" [ref=e290] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=na&range=0&id=0439fe05cd8aa19e774a3eabffffd7851d140127fa02ec5d7024968d0961cd4cf78fb79abeb5bf1f2961d63ca109e613087632d0f348d405385d9bc332f2a7f3a3f538e70986a6c9dafbf8b5e4cdc92a9abf6f60f28886d8e176ba49c24ba7d5474c75a803d1d3fd9d4d5be10ffa7ebfb5253d4bce04d908f2a4514fe5a66ebb707994aca2c312e6ff7b9aec6d55d4dbc5b384d8ef02494db13b92737823b3124dd810cc31e18fe70b574e24eb7e4853ca4fcb1199cf68314a8dee961b9e4ce780e0ae1dd71b9b71bfc290f642a6fd10d6
+            - generic [ref=e291]: 2025-06-01
+          - listitem [ref=e293]:
+            - generic [ref=e294]: "2"
+            - link "基于不动产登记数据的时空数据挖掘研究" [ref=e296] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=048606350da3dbaca9fcaf252ff070356dccf1c05065eefa7055de39958a3dfc0877b0f1658e1d7f95ed776f71ec612e3a9afca115714ba39ea9c170121587bd8e6bdd0b47c26cb4ae3038315db124902ed4b7f04e839d913434d17aa5ff4488986ca8f2babfd84f651310a01795a591a90cc71ea52d24ab08df57848cb9488d27077f26d04b803d71b30da2f344242bee9c1c83ecf5f56d69be85734243eb86803247d78e5ee0dd4270b41f1d65eb86c6330f5f56ecf7ee685049c5ae64926cf985c73c922ac8d53bf0bc162493e4879586b2d9ed265dac2a7936bfa8
+            - link "符卓" [ref=e298] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=na&range=0&id=048ed874f5ee02c81a54951698548d6305acf32c055cb58c51457e5cc128bdb06ccaf4dca3ba922a4f8dd7ffdc7717e6e5b6810f254200aad5f5981ccb747b71c88d318c82028c71834bb942e6f68ff82d158fa16d40fa19ce9e898032aa9deeabf3df6e06180fb578b35a3aecea89ecacff039aabb936deffc5d702cfe7c225be4920904affbe4b95013e90f8023f3f8d7624a86d609cac7ff2732b36413f974e6a4c2689d35e3d321a4ead977c9aa4aeafb4ba75f2b03d81a60f72a77c676d3c0eaf2cb6
+            - link "四川师范大学" [ref=e300] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=na&range=0&id=04e2fefbb1a3bffc416aeb3b9a8747774349b8207d7801c4fb9d0e89bd392749da305b419812d1e71657fc88a06e956119ae6a3296a65ec8a2545c136e05a727703fb3e019fa77dd4c5c3ad1c5b4b79b238f242cfe0adacecf13fad53d140e25dfe08b91ed0f655ca1d0dc2ab498bb3b85bd445ce2fa6189218f534214a300ef6f3de1ef7af28a8a88ee811e45f685bf6ae62600912ff33dda53ced098b5b99b651476b255494184917b874322a0d2d0b7157bfa70fea754b6a76089bbea98305aadb9bbf5e5a105845024c0c2ca32ba95
+            - generic [ref=e301]: 2023-12-15
+          - listitem [ref=e303]:
+            - generic [ref=e304]: "3"
+            - link "不可压缩两相冲击喷流的唯一性" [ref=e306] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=040eb79d3cab634a38810ebb37393ead5a486084032851625d18901ed5e46632ae5d6fddf1084ec604317045dce170d888bf710a3b9e6bd64808743f9e443c3143c0cf7c4c049c6fb126ecfd1e74a6e6d019bb5b19cb57e54f82fe43b51d8968036c9b387840626086c8b1fdcfaca8a35e5491f227db968dc08875b51da83a4d12f4b7258a85de073b39043bde935d3196728a578d36c990538fad26009512912ce693edf7c5b7726d1f473e1eb52b6e120d88fa57b4e49975dfe5a8d7aaf0d4ac0c3729c77f92166f917fc1bb7b5495aef37e73916fe64cb708
+            - link "何蕊岑" [ref=e308] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=na&range=0&id=0444196601ba9f3602e3a0c33edd7fb71f620974259f2b250be2914876e97cbc73cb111fd0f4c91d3d6d43e7bce54eeb2b597f51f4d1bfba0727763334d6fce18f2cff4ba26d48bea49a3f019dfef442278da907057b87c23ba1c135e657138a2c77c7ef18b20c986e847177ac4abac36ee92203185579266cc31709d191529ad0d4c1c7853fbddaa545f3c6f09a788c3f419d75bda8696a054b899c6f75e308e583c096ba7cf83dcdde78fa2b416125407d34820e0dfd0f63686f09a3640fc84f8e55146a53fff5
+            - link "《中国科学:数学》" [ref=e310] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=na&range=0&id=040440f31ba8e870cb26934afdb6ecc79e1b16bf6cf860e4a25234b54c0a4b4228e12bf79b1e5b8a8c4ac9efbb5c9e0de6b873c66d203aaea79adfa772774491282045cd16178053073338db8879ad7895244cfd646a5fcce45289a042666b77653100763e817e0979cefb8baf06d8c174ea4007959db2840031753b38f1d89316ab3446f7eda269b00459319dff3f00a4cbecabe2a113f62badca752edd8f104f685f6303331b68273613daedeba19bfef584d8b13311377f989ddf99ef36b6ca2a79e40c97badde7de49004091754f9eaf
+            - generic [ref=e311]: 2026-05-06
+          - listitem [ref=e313]:
+            - generic [ref=e314]: "4"
+            - link "中国非常规天然气地质特征、开发技术与发展前景" [ref=e316] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=04941aae3d135d80f22e058a9bc8bbe28533a58353adea67bb7745e396032f0127e78ef35fafab1b362cb835df1b70d58c687117be515f852b0a2bdd258b1e1fbe04bd3b9e987f9279b22bb236abaad19fcab8a72e575f142a362ed92be3a954ef8f20d900b26121fd05725a8d7c2665082397546d12289eb60813d7cef4f54ed33871e855606924f80f7b382c3ca58ac7af52cc77f00ee689e6a030a7fd6505345fad377f8b6167f9fbcaedb149fb3ed9fd7a351e083d721b20b02eff1bad0bd0fda2d93bc82d4e768384ede0af50c7ca69b8e0aca942602b78
+            - link "邹才能" [ref=e318] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=na&range=0&id=045559bcd136567104d55788e29164f8136ba1d5ad033b3e22c1605065395c490e001a61f3f6402961d601ad5234601fbafe8f1d25c045f360aa4eb0d0ef13a292757d57bd0270fa89aecba414c12786e1eb417ff727a91663e6c85c7caf22cc2247afcef1be4ec007549092443177a36650fe7661d7f4a41be16cbb536bdf2228381897e613c24d606864cc7f8d4ef5ec7cc533a84015df61a1d17e080543acc754195547922d4057652ed3f6341e84b28bca795e10547e839b5101906ed07d80139eb7302d1ef8
+            - link "《石油勘探与开发》" [ref=e320] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=na&range=0&id=04f9b90ab7938528602c5f84bf36de5ef17a7f3752e4e3daa763982694ff3162d9f7d15e48c264b4a889e1eff5bbf585ba1b6478f8f633cb9b1651e5b0350fe8d2caec3d07a555e86691f9b82a6d4f5761a4fcee9bac9db86f7e2b636d8712f38f888dae40836562a593be941548366f7f0cde969a572deccdab634d94f73c588cedd57c889288da52150b4f1ec68109ba622e2a506eceada0d7d9953d051f764fe0473532e4ce2c5814f72c76bcb7cfb6b62cd599e8c1f491c4e7201bc4d76a32f984396af4413192eb348852aa505c548e
+            - generic [ref=e321]: 2026-04-30
+          - listitem [ref=e323]:
+            - generic [ref=e324]: "5"
+            - link "数智赋能非遗博物馆智慧化转型理论思考与路径研究" [ref=e326] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=04910dfd7f66065858dc03c5f284410cdc388c31a4cff6a6449277c80fe99eaed140e83175ca6541f00a8d0a062a1e721357c557dcfcc80bb84e4455af7cea049a51df4301e1245955e6369b417b95f93c17c82652d3cfb70ab2fe452d849d86036d14c951ca5ad7be69165908aaa6c043456eb59fc6786a9d566dc31c384d04fc33eb903179d871c55e1fcd2493f08cabd08fcb6e1cf08c84e9299b33ebdfca4a2a35c26e5d790e1fcdb1ef787dadcf32984df012939f55467364a1dc61e998f8f32b3b0a28136cb6132d937022458186547cfe70295801224b
+            - link "王克平" [ref=e328] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=so&range=0&id=0412e35996260fca6bb82066bfc47a2e4f669210e058df0fc0bad634a69a41e4377c060f10673d83e86a78edb96cf0190e14b1a80d7cae0c1da2534e92282d3fdbecb880e18923407d553f086f796fdcbbc7f4bcd471f44dcc3104bdd0a05c9e1a4b00cdb02694fd416011f0a710ddba9f08c0e591b72f910874619647415574b87ec262b78e0bec5c97c645f78c7d28fb006ce719fe6f8c5ee44eaab16751786a74cffe7a5c19193697623c79f965f36598e34647f4c75f13e64691f0379a8760ee9667ce48a643
+            - link "《图书情报工作》" [ref=e330] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=so&range=0&id=047ea5aeb2ced2868d72c2d8bdc545beab85c8d2b661d41c516301eefd6af815e9c2cf793a4994f1774a4ce40a8d6d215954bb0239e64f57436cd1b085bc73efe2257de0a7a6bfd23f9dc1cf1cf28e612fcb2c9a223fdfd11cca100b929e58af9b9967c93d93acfe51765782c917afff4a0a37d664ade6f18299b95606c0b1642dae597392186c3b79a566defad58c444b25d7a8e9a3549d6c003d584d8e47da891c069e3010953957aa7e956a0e69266351a011d59391091fccbfa7b33e3e6f55d99cb3690f049449a7218c65ed822effa8
+            - generic [ref=e331]: 2026-05-18
+          - listitem [ref=e333]:
+            - generic [ref=e334]: "6"
+            - link "AI赋能的力学超材料设计范式演进" [ref=e336] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=048c816e75d707301277a54250e92ef20a5b4b17540ef97ebe006385d9f1f179ab0174e51b0b94e9f4d4b7514e75c2ff568678156c756b996f86717820c6495d7431bb4e39e2fd3b5cdbb23a911dd885e4f9aafd3456ad7311475c0449e375cc316a8ecd9123a95c2654f0bc3b94163650887aa66cad458e50669ebb699172ed5127f2179c6297180423c5ab4194d4f3a264b46bbd00997de575d0380357ad5cb97b09ffb570d14b7216268bdca2a14d4a1bbf22cb2c8900b0278b652c51b9ba8dd184829952030af3c7365e3d847648011db1897d8ee464ee39
+            - link "李建" [ref=e338] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=na&range=0&id=0471103fe96046e5c108ae83cc4805c13b1430a5dfe1ea7bb5d420f63ee35796aab8a69d6594cb880418f695fd2120ad7785623f94eab307ca4f7ca8725dec2294b63483ffad31828af63aba96ee8254c910d6e4e6e7703031235b03a3063b8b1e955390d0b900f68f150b93d14cd0da4935c0c5057f831695bfb833606a959ee3d170952475c30d8f8f1c218fad3c909453b3c9f2722dcc827e1dda242d3260de3bf9edc67182f39c4026a1abd2c356c3028870fd697981c05becc289cf538ba6c9b9d3ec
+            - link "《应用力学学报》" [ref=e340] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=na&range=0&id=04f14553d472ede439bc662fe9c4d39e58c2826648b2f73df1e01ce5ac906747f8eb239760eb7d4e69547678d5db545de267a394b31aa6905797d8aae0e4cfc5892b5c0045e6863b683884a696354d7b2d382e64959eb169667c1205e511ce42ea4ae3262aff6fe1f31f37569cbf2e5a5075fee306c865c31dccf84c602ddb10af280b11e882b0b4affe6780cb3194d5e51b85d328f496b5da60b24345ffa83bfd5cb9b3a20d5869e5b9b95aafabc42bb05d98ee429ed406227f6ae057a5cb3d3267ec8c45f4cca5df61d03ed80902faea0c
+            - generic [ref=e341]: 2026-05-06
+          - listitem [ref=e343]:
+            - generic [ref=e344]: "7"
+            - link "传统村落非遗景观韧性特征及其影响因素——以黔东南州侗族大歌为例" [ref=e346] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=048e07750b2db9c50b187688fa1b5646b37ec50b1d433b2f40705d0cbe95f43104af14eba9673915ff4355baa491db7ecae24d8a5c5665a53723c5d1bebf1fc3a79281b5e43ea80f84b3cbbc918efdfd284c40110f299bec33c82c29a01cb5b75f565ef244f0840c63a6271c84acf2c34c589b2971d695ec099f35cde3acf4855c674eb8a591aa7138110aec2d40fb0105af5f39aae00fe2cbc9ae492d3a8f1475ae822d079b2a844b0d5d631a246784eff6f288cde3ca05c9853c45de9de6e80ec95454ec44d6e189fff52834a647dcf883714b5a07fcfcb8fb
+            - link "杨立国" [ref=e348] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=ph&range=0&id=045abc243fbf8bc8c1cc8b799eb5b752150772a4ed3f9cccc3a05730a9f00cb5097a1ae17b43bbf1c7e864e1ce10c21c9782a66dc4c0283a42207a0de858338e03d9b967f26f34a767091f8b0eb6e1737393dde3a59ee823c9b4f2dfc5ea7b1eb57c9d8fc03ef238202c92f49e0547c91292e11c8a2aecc5456678f00bf72d6178e0e8251df66c6b4ae8c28876230568038c4728d0681dea0cf519ccb748882507573be02a9e6854901d4ce3fa3933da6d79a4ef17a906b3cfbb70ec786cea7fc15f57b48dda82c5
+            - link "《经济地理》" [ref=e350] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=ph&range=0&id=04f566521fb8e8c713b6c1bdafb65ae81236fa4c4398cad0b8ee122723aa76aaa3e49f00a7297a50f50fe5b1be2fbcd5e0df06b65dbc8ad9f4ad1322fa4438fc45471e193b299c840e177feaaab62b935237e0b7365c92eb732c0d21bd85a1d7b107a5b47a6875fce9b0f06658222eea6798320a70bfd1f0415c28a142d094e1a1857e0e4b2f5e78a63ad7556dbefe766aa5ff90f508892d96ab440e053ec83b2e82ca268b4f08536544117ac896d167384362096f8e809f4d5d9274d11f3e2281a349db546546c4834985510ab7e50ce71d
+            - generic [ref=e351]: 2026-05-19
+          - listitem [ref=e353]:
+            - generic [ref=e354]: "8"
+            - link "新型非常规高温超导材料——镍酸盐薄膜研究进展" [ref=e356] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=04ee5c76b622f8db18dab56d925bb07ff1a1c8399f59353a38facf84757b07b7810b1b4ea1a899c2f6ebb8467406ead087fc8f49d82c3d0492bc903d94cb3f0e6aba62953189aed390c4fac9d51276a606c6e57a682840baebed2ac2b264a50124d1798f6d365f7c8a19873a78931b811c16198e3c0c22fc9cbcfae9757d347a3b631e09507666e5586303ecc0023c192d27b250d8683cd7dae0f5c3f71f329f7e414afc9b9f6b743d226bdf5de2771e7d4e8a31adfd017317fec68ac1b885de6b8caada5ee885db011084caacc472f93d872effb45085a2
+            - link "乔梁" [ref=e358] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=na&range=0&id=043d746288848381d1c5ffb9ceabd480a917260085236926dfc30b2ba9f02c7df0af5d1d8b0052567c63fa0d257eea75d9ccceb954085ff010992acbfa8c2cecd806011396d190f8c2cc9080bfad08979b0db419a843ba7760209b1522b8671f261caef1ff8286118cf4dedde941f43ff11a20a7e087aac56d4f9945ff6c41089f55764a31bfe423d504fe836df34129c688049aa8e6c1c995ab40e51be72641390fdb4e38c43a1ae9f9d5e9517ea59eb3e1fa5e08bcf33902b723947bf1aea091036684fe
+            - link "《四川师范大学学报(自然科学版)》" [ref=e360] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=na&range=0&id=04f5ebbc93615ccd333fd073c61a45b0a1a84b8204deffee8190c1f3437fd8eebb3dcee47eb7aca42d21b86d0f9ae161abd946a372bd19863541482214357568310ca50b1fb4d8b556c89dca131ab32ce586bfe11e4acf6669b741c7700675f74118febe328d4825618b2eff2e0ae7c7093f6bebf3ae2be4f8df65e992b45d9606b284930e4663ea31cdfb6e3839e7429b877bc36f9fa49b3831f7a6d64285d09496aecb33b1104a8dd82b3ea2bfa1e310712a4ae2df539205fded339a6c3e655d719f2ceb91eba67157669321160c47b892
+            - generic [ref=e361]: 2026-04-15
+          - listitem [ref=e363]:
+            - generic [ref=e364]: "9"
+            - link "新发展理念引领海洋经济高质量发展：“十四五”回顾与“十五五”展望" [ref=e366] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=04ba891e264fbf02d868d704040d2455bd9a221c16e7905bb5b790840701c0c450884475975ead5cc195923f6f088a0d0db695c29f8a21d2fcb2f150b13b1f226f2ca344d9973e107ba15b63c44ee0af9e5378e4a2bb47d5bbf6bd703bf91efdaac3ddcd98ee3fab4d92f586ed79d6afdfb692be7d3b816f4c9fc3de2611e95beef5a8b39e3f7093cd05a2161c276533c1ddde29948374909e742c0c7eb38f64006f2b34fe4db6bbfddfd277d32d2c7621020d6f78edcd7d2ed006ade85879b1e8492ac8929e2423c0d8777671664503a49da75be576ec71a643
+            - link "于小悦" [ref=e368] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=na&range=0&id=0492ab10e71850c5f360839c4ba047ec03b005a0e1a369dece6e2560fee7a13116b1703a4b4caf803501044bbbcd9d07e3f31ec686b55d6b0a1824bba12ece7c1863fe4e6befd14f216c288e203742f5766aca0b6b17f5a1312c679eccf344ce80c28841c1f7c84061f9d1fc97cf6787a9d968aa54ba697092f10bff113eb421b8efa9349ca4bc0f315aaa5055a54ac4c4039e506907abfe8c4773c32086c5d7fb0168c85118ee4f92cfab3f15d9dce4e21250e4d8b6fa7eca1e1edb4ce0dd1564b8ed609036c255
+            - link "《产业经济评论》" [ref=e370] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=na&range=0&id=04998f508bb28c3fc1d6fa1d247f454b4c1e5262e2922842a8c885d2e52f40deca6b270949d169426540e62bac488ba88c9ea2ec5dd37d64b0e09a2a0caaaac14198c2eab471f881a22eaa260ac7d469563e7fd499e21bdf8cdb71760a37831e690c020441535e1c25d45f9e7643528c9b05a1dbaee9f010ab7788d19ee6dc723bd2a1aadd1ddccb05a4516bc5b1596b27d8be4b766d5ed0a402f3a98c580350dbf2f93152c5b2eb815da57d9d9672de9d9f3826c2eccf6ac68cd3eb50a87cd2e655d9d81f20ac6e301ca4bf5d8f047a7ca2
+            - generic [ref=e371]: 2026-05-11
+          - listitem [ref=e373]:
+            - generic [ref=e374]: "10"
+            - link "“公共数据归国家所有”的宪法检视" [ref=e376] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/article?cate=all&range=0&id=044762ac5b652d7a19fa14e5c5a40e2d206254089c403015fcd3c77b97a0881a53f6649612daf71c95099ae857c6d5b04d1529503c08106e319b9e674239a5f2f76e606d8f66e2ddc6be8e72cc58eb71d3cdf420426376659de733be65ba386b8472702402383631629b8dec2099dfeb442a38599dd3c388207819860f831e21b67d6ec785b8416a8feb26a1259789ab76b87bbba5de18362a570ea4401c5457e0738f24736ba64f944763c5d3663130b7efd3c94945711627735e77e70159eef406596ff187696506cb97c2fa6e63f837c73736c698adca29
+            - link "胡萧力" [ref=e378] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/author?cate=so&range=0&id=045a5ce3a8c4a58be3eb78f3ba61d1b378b388424cb84f77f08f364d685085522d21930b9a89bc8aa7b772eea49394e54f0e0f61d0abc19e787b1f1eb7b39acdf9fcfa26b0d7146314756b4ccdab2b7515ec15454e2440049360f66dd1df28f6888511026799bf04ee2b5893c60f79582a6d660a64a08bdddff39650b6d5f4fc8117a674bb5261e227a959ffae8fd1dc3b1ee59cf1a9886f5d0a6d0cd6beaa2526843205428d045a22b1961a658fe81957f1c697667f8f1c1a5907de0a1308bfa4c5e2635930bd26
+            - link "《法学研究》" [ref=e380] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/navi?cate=so&range=0&id=04b191138430915332d5310b72324655e9ffed79f7e395023ac43f6a5e9d3344d70e051bdc3377f889d8bbfe5b5d872a63c36abc3fcc139c462ad044f2a1cdbcc908d20caf06129eff3f73f92d60e0003322bde8bf6b41bb09dc7baca7d0a1b17ba31c62d893fa86bcbacad43c9931d630530e2b34a85f53f51092831397a5b4bd6a1b26c367df089341da5fa41c52c37789c6323dd1e01476089655c93cbfba06d1173b007ccd615f35e4fad735eaf5e9fe0b8a7147e27de7b31a4ceb95b04aaddc489dac9d648776ba39b415db9f0972d8
+            - generic [ref=e381]: 2026-05-21
+      - generic [ref=e383]:
+        - paragraph [ref=e384]: 热词榜
+        - generic [ref=e386]:
+          - generic [ref=e387] [cursor=pointer]: 周
+          - generic [ref=e388] [cursor=pointer]: 月
+        - list [ref=e389]:
+          - listitem [ref=e390]:
+            - generic [ref=e391]: "1"
+            - link "人工智能" [ref=e393] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=04ed7e226dc1c2c51d54fe96a8c90e5a2d95f06ca4a880b6b412bb2ae3bfa44519fc97a428616065e49694daae5e46ed72eb07c81d5211630b256eb93bf8494ba34c83831891a3e01458ad0820768802135f74ec27f422dce203904a879dc3c1d7e824dd47503a0412a2295f83da3f00994b33ce3a865cc1803da293fbe8e847108776db383509cbd14bc074e59bc6ca1132d1265787010e04335bab5931f2641fe10715
+            - generic [ref=e395]: 热度值8434
+          - listitem [ref=e396]:
+            - generic [ref=e397]: "2"
+            - link "耐心资本" [ref=e399] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=04480900018a4f7fc8ea4a83039c886eab008268fac9397c35f9872b1c7ae3102affce3ac23c85f8e5953838994d833c9e1948cb860f7259687960b8d2ac35c1cd4bf8d3cafbf0a9f203aa75e5e818872cd41df23f4d4b68fe52e35915f0aafb8594f5e57b3d718c043788e0960ccebb9d011ff2b4c58e4174ecd6999fa5a902645febb59ffe8914762ed007fc9453536f721548b70bc1c3b5abc0c4aa69b68ef2b40d11
+            - generic [ref=e401]: 热度值4907
+          - listitem [ref=e402]:
+            - generic [ref=e403]: "3"
+            - link "数字化转型" [ref=e405] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=043efceea20911ad01d56971df715fd0f724381ff5fd58e186ed3d7616eac791358c807cfa6fddaafba97f474239932b34995c55940d745164fb56b32d32184401708d8f454761b1fa5c442d44c46bbdc9fec86f89f08cc42224945c1e999a204ee3224e1bd6bd96a2a3e9aa432d3987ce67a980e918566ce9a4b5251e26f0b3b9840031d7ed9242cd7d3f8446de47ee3029ca141b424e05c836d3c31d1c88022d52e8946b1ec9
+            - generic [ref=e407]: 热度值3311
+          - listitem [ref=e408]:
+            - generic [ref=e409]: "4"
+            - link "数字经济" [ref=e411] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=04f65e119cea8bd89f6610b6608747a22ec7d15d92b83c3f014193357ac89c4646e8c5990f264b86a3730df98a7b0c7a0d9a493f01f0ffd562e98c5b2f0868e191bf3dc143c8f3d8c3a996caf9f6ee4f405ee37ef8176dad8977e28aa9c737d7f437879de105b588f63871898f1ba5c883d1f4d6fa2109d23fbfbe1f7a9ff8ea284dc3ea8241c697a30d8ca615d5fc37e65823f304d36373ba427c0229cf90c738afcec3
+            - generic [ref=e413]: 热度值2993
+          - listitem [ref=e414]:
+            - generic [ref=e415]: "5"
+            - link "供应链韧性" [ref=e417] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=041fa0e640f8fb265e104ecd9887142d1e653994117c1bd41500b5ae3e17e8e21f4b3dee685b9744b6730270d8475faf3cf3897a522e2a989620cd624631cf3d6762dd2865919d9e0b5f88a1bfcf5f420540ca551dbbf00e08317073c78ad62f7f88b9c79d7d00ed10c372bb75e067c61d34663a4aeeb03933b51a67282cacbb71495616cd6ddfbc1e7cb081a17911983f5deaf7fb3466d9ab7779f2050cde19572b0d9cdfbc2c
+            - generic [ref=e419]: 热度值2276
+          - listitem [ref=e420]:
+            - generic [ref=e421]: "6"
+            - link "新质生产力" [ref=e423] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=048db0f62fce395f4b88083b4a04be6ce542e88c4aa6251e71969f9bf433894c39d6752842a13b7b1b4122cf414c9d3a0431cda653c8e5c9e4f6cd1414c07647510400d718d76ad45c331215278c603c4c57b2271bda68f83a741b916629355edffa643a10464c87410d478af06c566c39a4469819d4ccce25d456e408184346deff7047155a1042b38fb01a9e9b64cda53147549b8e52a4bbd3de1280468f3d4ac215e22dd3ba
+            - generic [ref=e425]: 热度值2240
+          - listitem [ref=e426]:
+            - generic [ref=e427]: "7"
+            - link "绿色金融" [ref=e429] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=046cb8784bd44a57fbf2374ca0fd8adc86cc1c2c9d1a145f01466268c7daccad9e5368050d2709f0c9727ef416175aebf98f697fb0653e17b4b8f4e6683f47bbfd7c4240b0eeec433808dc3f32e10d4e42e16289584d0566587ef9a2af12aeb4f660e1441dc4174375ddda0dca9b230f89f29ea3e59a163719dbcb84ce8a59d532a2f65feb6067786a99125a4ca23bd807325ca9842aff1a55c64374be4849b279dec547
+            - generic [ref=e431]: 热度值2200
+          - listitem [ref=e432]:
+            - generic [ref=e433]: "8"
+            - link "低空经济" [ref=e435] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=04cf1602cb6ead96b0aeb5b0fb131ef04398aaf2e54f407d100051583f9227010b1db400cb9a999be63ddc6ce53bc9bff4e726be87224f44116a2f7be304db29a23df5f42d5b8dd629f7df9f656272a29725c41243d482d099a0e4e8e5968d7e042940ee15721e7821f360a206ad2fcccd79ae461ab324765c9778dae891e055104dd8aba3807534fc0863bc0c48d861319ebc71ad3c2df6c6733a1aa72d49c643004afb
+            - generic [ref=e437]: 热度值2012
+          - listitem [ref=e438]:
+            - generic [ref=e439]: "9"
+            - link "盈利能力分析" [ref=e441] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=047da69d1b334dbbb0fcd097c1f6f4e77967d3ed02e533cf6514cc8af7f4c79654141b2784bdf73144c3e20cd79b586b135da977bb5318274b84fe43faed5ed565cec86ecfdfc7cc76218bc93fe512c98e2c2da4d9dd722349527281843ecb604189c82cfa524e2dc5f4f389140d3d0d1b0d3073e253fa7477056929a51bc22e63fad03bf9db99c281c78cf58f7b4d17c7e748a95633f09592bac0b22579791a316031611c2534050067
+            - generic [ref=e443]: 热度值1857
+          - listitem [ref=e444]:
+            - generic [ref=e445]: "10"
+            - link "数字普惠金融" [ref=e447] [cursor=pointer]:
+              - /url: https://link.cnki.net/rankinglist/hotword?range=0&id=04ab70cc9dc0c35e8f526888244306938c6511d8d22c370531ab0ccefe478497394c424d8c5352ed23a3f42fcc9add367272cd2d1674c83452739641c17a18ba7e27d76331eeb09394e391d1dfef39c0bbfe82c618138c263428f05cd95c5f238b94ccb978a9046fc83964d297c0d064448d2493caa17f0b0747ccb205a9de61b93eaed3dbf2c7192c76a11573ddd9d70611cc5fea393a50c974dce9c1824e5688caa92338dd0510a9bbcd
+            - generic [ref=e449]: 热度值1837
+    - generic [ref=e451]:
+      - heading "Recommendation 知网推荐" [level=2] [ref=e452]:
+        - generic [ref=e453]: Recommendation
+        - generic [ref=e454]: 知网推荐
+      - generic [ref=e455]:
+        - generic [ref=e456] [cursor=pointer]: 主编推荐
+        - generic [ref=e457] [cursor=pointer]: 图书推荐
+      - generic [ref=e458]:
+        - generic [ref=e461]: 最新
+        - generic [ref=e467]: 热门
+    - generic [ref=e472]:
+      - heading "CNKI Updates 知网动态 了解更多" [level=2] [ref=e473]:
+        - generic [ref=e474]: CNKI Updates
+        - generic [ref=e475]: 知网动态
+        - link "了解更多" [ref=e476] [cursor=pointer]:
+          - /url: https://www.cnki.net/subpages/news.html
+      - generic [ref=e477]:
+        - generic [ref=e478]:
+          - paragraph [ref=e479]:
+            - generic [ref=e480]: 04-28
+            - generic [ref=e481]: "2026"
+          - generic [ref=e482]:
+            - link "诚邀参加2026年“陶行知教育思想理论研究与创新实践”学术研讨会！" [ref=e483] [cursor=pointer]:
+              - /url: https://mp.weixin.qq.com/s/-L5Szo7UbRFnbNaal8eyTA
+            - paragraph [ref=e484]: 2026年6月27日至30日，2026年“陶行知教育思想理论研究与创新实践”学术研讨会将于南京举办！
+        - generic [ref=e485]:
+          - paragraph [ref=e486]:
+            - generic [ref=e487]: 04-27
+            - generic [ref=e488]: "2026"
+          - generic [ref=e489]:
+            - link "《管理世界》大讲堂2026年第四期来啦!" [ref=e490] [cursor=pointer]:
+              - /url: https://k.cnki.net/themeInfo/1987
+            - paragraph [ref=e491]: 本期嘉宾来自：温州商学院、南京大学、复旦大学、同济大学、上海人工智能实验室、浙江工商大学、湖南大学、南开大学、清华大学及中国人民大学。
+        - generic [ref=e492]:
+          - paragraph [ref=e493]:
+            - generic [ref=e494]: 04-21
+            - generic [ref=e495]: "2026"
+          - generic [ref=e496]:
+            - link "第五届全民阅读大会“江右书旅”——知网邀您共赴书香之约" [ref=e497] [cursor=pointer]:
+              - /url: https://yuedu.cnki.net/jiangxi.html
+            - paragraph [ref=e498]: 2026年全民阅读大会即将在江西南昌拉开帷幕，由咪咕数媒、中国知网、京东、帆书、凯叔讲故事多方共同搭建的线上主会场——“江右书旅”互动专区已于4月10日正式上线，中国知网诚邀全国读者共赴一场有温度、有回响的书香盛宴。
+        - generic [ref=e499]:
+          - paragraph [ref=e500]:
+            - generic [ref=e501]: 04-20
+            - generic [ref=e502]: "2026"
+          - generic [ref=e503]:
+            - link "“学术成果汇编”征稿启事" [ref=e504] [cursor=pointer]:
+              - /url: https://yccb.cnki.net/#/article-detail?id=9898b6f8-6ac2-4fab-8ec1-fa9502041850&type=5&hideSearch=1
+            - paragraph [ref=e505]: “学术成果汇编”由中国知网推出，汇编作者本人/他人知网收录文献，以纸质图书或电子图书形式出版，并同步上线知网各平台。
+        - generic [ref=e506]:
+          - paragraph [ref=e507]:
+            - generic [ref=e508]: 04-15
+            - generic [ref=e509]: "2026"
+          - generic [ref=e510]:
+            - link "《基层农技推广》征稿啦" [ref=e511] [cursor=pointer]:
+              - /url: https://yccb.cnki.net/#/article-detail?id=ba238438-bf51-47c8-9002-d9fbdec27de6&type=5&hideSearch=1
+            - paragraph [ref=e512]: 《基层农技推广》面向农业院校师生、农技推广人员、农业从业者、农业领域管理人员等征稿啦！
+      - generic [ref=e514]:
+        - generic [ref=e516]:
+          - img [ref=e519]
+          - img [ref=e522]
+        - generic [ref=e525] [cursor=pointer]:
+          - heading "诚邀参加2026年“陶行知教育思想理论研究与创新实践”学术研讨会！" [level=5] [ref=e528]
+          - heading "《管理世界》大讲堂2026年第四期来啦!" [level=5] [ref=e531]
+          - heading "第五届全民阅读大会“江右书旅”——知网邀您共赴书香之约" [level=5] [ref=e534]
+          - heading "“学术成果汇编”征稿启事" [level=5] [ref=e537]
+          - heading "《基层农技推广》征稿啦" [level=5] [ref=e540]
+          - heading "展师能·塑名师“创意写作赋能写作教育”论文、课例征集活动正式启动" [level=5] [ref=e543]
+          - heading "“2026科研诚信公益大讲堂——大学生毕业论文写作指导系列讲座之第二讲：论文撰写与答辩”重磅开讲！" [level=5] [ref=e546]
+          - heading "出版级人工翻译母语润色，为知识全球传播保驾护航！" [level=5] [ref=e549]
+          - heading "中国知网博士学术专著丛书征稿启事" [level=5] [ref=e552]
+          - heading "中国知网高被引学者个人成果汇编/学术专著征稿函" [level=5] [ref=e555]
+    - generic [ref=e559]:
+      - heading "New Products 新品速递" [level=2] [ref=e560]:
+        - generic [ref=e561]: New Products
+        - generic [ref=e562]: 新品速递
+      - list [ref=e563]:
+        - listitem [ref=e564]:
+          - generic [ref=e565]:
+            - link [ref=e567] [cursor=pointer]:
+              - /url: https://claw.cnki.net/
+            - generic [ref=e568]:
+              - heading "CNKI Claw全新上线" [level=6] [ref=e569]:
+                - link "CNKI Claw全新上线" [ref=e570] [cursor=pointer]:
+                  - /url: https://claw.cnki.net/
+              - paragraph [ref=e571]:
+                - text: CNKI Claw助你读懂海量文献，构建知识体系，守护科研初心，让深度探索不再孤独！
+                - link "[查看详情]" [ref=e572] [cursor=pointer]:
+                  - /url: https://claw.cnki.net/
+              - paragraph [ref=e573]: 2026-05-22
+        - listitem [ref=e574]:
+          - generic [ref=e575]:
+            - link [ref=e577] [cursor=pointer]:
+              - /url: https://gw.cnki.net/
+            - generic [ref=e578]:
+              - heading "公文大模型（政知通）重磅升级" [level=6] [ref=e579]:
+                - link "公文大模型（政知通）重磅升级" [ref=e580] [cursor=pointer]:
+                  - /url: https://gw.cnki.net/
+              - paragraph [ref=e581]:
+                - text: 面向党政机关、科研院所和企事业单位提供调研助手、智能公文写作、智能公文核稿、智能查重比对...
+                - link "[查看详情]" [ref=e582] [cursor=pointer]:
+                  - /url: https://gw.cnki.net/
+              - paragraph [ref=e583]: 2025-12-26
+        - listitem [ref=e584]:
+          - generic [ref=e585]:
+            - link [ref=e587] [cursor=pointer]:
+              - /url: https://biaozhi.cnki.net
+            - generic [ref=e588]:
+              - heading "标准质量评估服务平台重磅发布！" [level=6] [ref=e589]:
+                - link "标准质量评估服务平台重磅发布！" [ref=e590] [cursor=pointer]:
+                  - /url: https://biaozhi.cnki.net
+              - paragraph [ref=e591]:
+                - text: 标准质量评估服务平台集成全量标准资源，以提升标准制定质量为核心，聚焦于标准质量的专业评估...
+                - link "[查看详情]" [ref=e592] [cursor=pointer]:
+                  - /url: https://biaozhi.cnki.net
+              - paragraph [ref=e593]: 2025-12-16
+        - listitem [ref=e594]:
+          - generic [ref=e595]:
+            - link [ref=e597] [cursor=pointer]:
+              - /url: https://cajx.cnki.net/webcaj/
+            - generic [ref=e598]:
+              - heading "CAJX阅读器云服务版" [level=6] [ref=e599]:
+                - link "CAJX阅读器云服务版" [ref=e600] [cursor=pointer]:
+                  - /url: https://cajx.cnki.net/webcaj/
+              - paragraph [ref=e601]:
+                - text: CAJX阅读器云服务版是最新打造的桌面级在线阅读服务，提供在线全文翻译、格式转换等系列实用...
+                - link "[查看详情]" [ref=e602] [cursor=pointer]:
+                  - /url: https://cajx.cnki.net/webcaj/
+              - paragraph [ref=e603]: 2025-12-08
+    - generic [ref=e604]:
+      - generic [ref=e605]:
+        - list:
+          - listitem [ref=e606]:
+            - generic [ref=e607]: 读者服务
+            - link "购买知网卡" [ref=e608] [cursor=pointer]:
+              - /url: https://vipcard.cnki.net/ec/skwd/skwd.htm
+            - link "充值中心" [ref=e609] [cursor=pointer]:
+              - /url: https://zhifu.cnki.net/
+            - link "我的CNKI" [ref=e610] [cursor=pointer]:
+              - /url: https://i.cnki.net/
+            - link "帮助中心" [ref=e611] [cursor=pointer]:
+              - /url: https://service.cnki.net/
+          - listitem [ref=e612]:
+            - generic [ref=e613]: CNKI常用软件下载
+            - link "CAJViewer浏览器" [ref=e614] [cursor=pointer]:
+              - /url: https://cajviewer.cnki.net
+            - link "知网研学（原E-Study）" [ref=e615] [cursor=pointer]:
+              - /url: https://estudy.cnki.net/
+            - link "下载中心" [ref=e616] [cursor=pointer]:
+              - /url: https://www.cnki.net/software/xzydq.htm
+            - link "标准阅读器" [ref=e617] [cursor=pointer]:
+              - /url: https://piccache.cnki.net/kdn/software/standardreader.exe
+          - listitem [ref=e618]:
+            - generic [ref=e619]: 特色服务
+            - link "手机知网" [ref=e620] [cursor=pointer]:
+              - /url: https://wap.cnki.net/
+            - link "知网书店" [ref=e621] [cursor=pointer]:
+              - /url: https://book.cnki.net/
+            - link "知网文库" [ref=e622] [cursor=pointer]:
+              - /url: https://wenku.cnki.net
+            - link "知网阅读" [ref=e623] [cursor=pointer]:
+              - /url: https://mall.cnki.net/
+          - listitem [ref=e624]:
+            - generic [ref=e625]: 客户服务
+            - generic [ref=e626]: 订卡热线：400-819-9993
+            - generic [ref=e627]: 服务热线：400-810-9888
+            - generic [ref=e628]:
+              - text: 在线咨询：
+              - link "service.cnki.net" [ref=e629] [cursor=pointer]:
+                - /url: https://service.cnki.net/
+            - generic [ref=e630]: 邮件咨询：help@cnki.net
+          - listitem [ref=e631]:
+            - generic [ref=e632]: 监督举报
+            - generic [ref=e633]: 违法和不良信息举报电话：400-062-8866
+            - generic [ref=e634]: 违法和不良信息举报邮箱：jubao@cnki.net
+            - generic [ref=e635]: 合规举报邮箱：zwhegui-tsjb@cnki.net
+            - generic [ref=e636]:
+              - text: 服务监督：400-819-1966（
+              - link "fwjd.cnki.net" [ref=e637] [cursor=pointer]:
+                - /url: https://fwjd.cnki.net
+              - text: ）
+          - listitem [ref=e638]:
+            - link "新浪微博客服" [ref=e639] [cursor=pointer]:
+              - /url: https://e.weibo.com/u/3059308095
+              - generic [ref=e641]: 新浪微博客服
+            - link "官方微信" [ref=e642] [cursor=pointer]:
+              - /url: javascript:void(0)
+              - generic [ref=e644]: 官方微信
+      - generic [ref=e645]:
+        - generic [ref=e646]:
+          - generic [ref=e648]:
+            - generic [ref=e649]:
+              - link "关于我们" [ref=e650] [cursor=pointer]:
+                - /url: https://www.cnki.net/gycnki/gycnki.htm
+              - link "CNKI 荣誉" [ref=e651] [cursor=pointer]:
+                - /url: https://www.cnki.net/other/gonggao/gongsirongyu.html
+              - link "客服中心" [ref=e652] [cursor=pointer]:
+                - /url: https://service.cnki.net/
+              - link "用户建议" [ref=e653] [cursor=pointer]:
+                - /url: https://service.cnki.net/home?flag=1
+              - link "知网招聘" [ref=e654] [cursor=pointer]:
+                - /url: https://piccache.cnki.net/index/cnkirecruit/index.html
+              - link "知网推广" [ref=e655] [cursor=pointer]:
+                - /url: https://a.cnki.net/
+            - generic [ref=e656]: © 1998-2026 中国知网（CNKI）
+          - link [ref=e657] [cursor=pointer]:
+            - /url: https://ss.knet.cn/verifyseal.dll?sn=e13111111010043364isll000000&a=1&pa=0.08881110103584755
+        - generic [ref=e658]:
+          - generic [ref=e659]:
+            - link "京ICP备11019815号-4" [ref=e660] [cursor=pointer]:
+              - /url: https://beian.miit.gov.cn/
+            - text: 京ICP证040431号
+            - link "网络出版服务许可证网出证(京)字第416号" [ref=e661] [cursor=pointer]:
+              - /url: https://piccache.cnki.net/index/images/gb/416.jpg
+            - link "出版物经营许可证" [ref=e662] [cursor=pointer]:
+              - /url: https://piccache.cnki.net/index/images/gb/170001.jpg
+            - text: 京公网安备11010802020460号 互联网宗教信息服务许可证：京（2026）0000014
+          - text: 同方知网数字科技有限公司 KDN 平台基础技术由 AIKBase 提供.
+    - link "在线咨询" [ref=e664] [cursor=pointer]:
+      - /url: https://service.cnki.net
+      - generic [ref=e667]: 在线咨询

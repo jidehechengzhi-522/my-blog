@@ -1,0 +1,168 @@
+- generic [ref=e6]:
+  - generic [ref=e7]:
+    - link [ref=e8] [cursor=pointer]:
+      - /url: javascript:history.back(-1);
+    - generic [ref=e11]: 本刊内找到12516篇文章
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - link [ref=e15] [cursor=pointer]:
+        - /url: javascript:history.back(-1);
+      - generic [ref=e16]:
+        - textbox [ref=e17]: STM32 智能
+        - generic [ref=e18]: 12516篇
+      - generic [ref=e19]:
+        - generic [ref=e20] [cursor=pointer]: 搜索
+        - link [ref=e21] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Analyze/Index?key=STM32 智能&database=&fieldType=101&articleType=0
+    - generic [ref=e22]:
+      - generic [ref=e23]: 文献
+      - link "期刊" [ref=e24] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/web/Journal/Search?kw=STM32 智能
+      - link "图书" [ref=e25] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/web/XinKeBook/Search?kw=STM32 智能
+      - link "工具书" [ref=e26] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/node/dict/Search?kw=STM32 智能
+  - generic [ref=e27]:
+    - generic [ref=e28] [cursor=pointer]:
+      - text: 主题
+      - img [ref=e29]
+    - generic [ref=e30] [cursor=pointer]:
+      - text: 相关度
+      - img [ref=e31]
+    - generic [ref=e32] [cursor=pointer]:
+      - text: 全部类型
+      - img [ref=e33]
+    - generic [ref=e34] [cursor=pointer]:
+      - text: 时间
+      - img [ref=e35]
+    - img [ref=e38] [cursor=pointer]
+  - generic [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - link "基于STM32的多传感智能小车控制系统设计 郭峻宇 白英凯 方孜儇 吴倩仪 为满足智能移动机器人在简单环境下的导航需求，本文设计基于STM32F103C8微控制器的智能移动平台控制系统。该系统集成超声波传感器、四路红外传感器及光... 汽车电器 2026年01期" [ref=e43] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/QCDQ202601019.html
+          - generic [ref=e44]: 基于STM32的多传感智能小车控制系统设计
+          - generic [ref=e45]: 郭峻宇 白英凯 方孜儇 吴倩仪
+          - generic [ref=e46]: 为满足智能移动机器人在简单环境下的导航需求，本文设计基于STM32F103C8微控制器的智能移动平台控制系统。该系统集成超声波传感器、四路红外传感器及光...
+          - generic [ref=e47]: 汽车电器 2026年01期
+        - link "下载:2014 引用:2" [ref=e48] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e49]:
+        - link "基于STM32单片机的智能家居系统设计 胡自翔 陈俊材 随着科学技术的不断发展,人们的日常工作生活中也出现了越来越多的现代化设备,该些设备为人们的生产生活提供了极大的便利,而STM32单片机以及智能家居的... 电子技术与软件工程 2018年01期" [ref=e50] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/DZRU201801205.html
+          - generic [ref=e51]: 基于STM32单片机的智能家居系统设计
+          - generic [ref=e52]: 胡自翔 陈俊材
+          - generic [ref=e53]: 随着科学技术的不断发展,人们的日常工作生活中也出现了越来越多的现代化设备,该些设备为人们的生产生活提供了极大的便利,而STM32单片机以及智能家居的...
+          - generic [ref=e54]: 电子技术与软件工程 2018年01期
+        - link "下载:1912 引用:2" [ref=e55] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e56]:
+        - link "基于STM32的智能家居设计 闫华 戴月真 曹晓慧 张华正 许胜 随着人们对生活质量的要求提高,智能家居这一新兴产业正在蓬勃发展。智能家居以物联网,嵌入式技术为支撑,通过对家居环境的检测调节,电器的远程智能化控... 城市建设理论研究(电子版) 2018年14期" [ref=e57] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/CSJL201814148.html
+          - generic [ref=e58]: 基于STM32的智能家居设计
+          - generic [ref=e59]: 闫华 戴月真 曹晓慧 张华正 许胜
+          - generic [ref=e60]: 随着人们对生活质量的要求提高,智能家居这一新兴产业正在蓬勃发展。智能家居以物联网,嵌入式技术为支撑,通过对家居环境的检测调节,电器的远程智能化控...
+          - generic [ref=e61]: 城市建设理论研究(电子版) 2018年14期
+        - link "下载:1193 引用:5" [ref=e62] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e63]:
+        - link "stm32单片机在智能家居的应用研究 刘云波 在经过蒸汽革命、电气革命后,世界已经步入到以电子信息技术为主的第三次技术革命,色彩斑斓的网络世界、智能舒适的现代家居无一不在彻底的改变着人们的... 中国新通信 2018年18期" [ref=e64] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/TXWL201818091.html
+          - generic [ref=e65]: stm32单片机在智能家居的应用研究
+          - generic [ref=e66]: 刘云波
+          - generic [ref=e67]: 在经过蒸汽革命、电气革命后,世界已经步入到以电子信息技术为主的第三次技术革命,色彩斑斓的网络世界、智能舒适的现代家居无一不在彻底的改变着人们的...
+          - generic [ref=e68]: 中国新通信 2018年18期
+        - link "下载:974 引用:3" [ref=e69] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e70]:
+        - link "基于STM32单片机的双线循迹智能车研究 乔天来 随着社会不断加大对汽车自动避障与循迹功能的研发投入,各高校和科研院所也相继鼓励学生进行自动双线循迹智能车的开发研究。本文主要研究基于STM32单片... 计算机产品与流通 2018年07期" [ref=e71] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/WXXJ201807089.html
+          - generic [ref=e72]: 基于STM32单片机的双线循迹智能车研究
+          - generic [ref=e73]: 乔天来
+          - generic [ref=e74]: 随着社会不断加大对汽车自动避障与循迹功能的研发投入,各高校和科研院所也相继鼓励学生进行自动双线循迹智能车的开发研究。本文主要研究基于STM32单片...
+          - generic [ref=e75]: 计算机产品与流通 2018年07期
+        - link "下载:828 引用:0" [ref=e76] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e77]:
+        - link "基于STM32的智能跟踪小车的设计 俞文武 程恒文 金天宝 王艳 本项目主要利用小车对于发射器的识别与跟踪,来实现小车的自动定位跟踪,该设计是通过控制芯片STM32单片机采集由超声波发射器返回的数据,再通过STM32进行... 山东工业技术 2017年08期" [ref=e78] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/SDGJ201708259.html
+          - generic [ref=e79]: 基于STM32的智能跟踪小车的设计
+          - generic [ref=e80]: 俞文武 程恒文 金天宝 王艳
+          - generic [ref=e81]: 本项目主要利用小车对于发射器的识别与跟踪,来实现小车的自动定位跟踪,该设计是通过控制芯片STM32单片机采集由超声波发射器返回的数据,再通过STM32进行...
+          - generic [ref=e82]: 山东工业技术 2017年08期
+        - link "下载:497 引用:4" [ref=e83] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e84]:
+        - link "基于STM32单片机的智能家居控制系统设计以及实现研究 刘海峰 当前市场上智能防盗、防火等产品众多,但远程报警系统智能家居产品成本较高,如何达到家居信息化、网络化,已经成为智能家居系统发展的方向。基于经济性原... 技术与市场 2017年09期" [ref=e85] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Article/JSYS201709088.html
+          - generic [ref=e86]: 基于STM32单片机的智能家居控制系统设计以及实现研究
+          - generic [ref=e87]: 刘海峰
+          - generic [ref=e88]: 当前市场上智能防盗、防火等产品众多,但远程报警系统智能家居产品成本较高,如何达到家居信息化、网络化,已经成为智能家居系统发展的方向。基于经济性原...
+          - generic [ref=e89]: 技术与市场 2017年09期
+        - link "下载:2256 引用:12" [ref=e90] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e91]:
+        - link "基于STM32和ZigBee的智能家居监测与控制系统设计 季思尧 随着物联网技术的发展,智能家居系统逐渐成为日常生活的一部分,使得居家生活更加便利和舒适。然而,目前的智能家居系统仍然面临一些挑战,如高成本、用户... 淮北师范大学 硕士论文 2024年" [ref=e92] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Dissertation/Article/1024736697.nh.html
+          - generic [ref=e93]: 基于STM32和ZigBee的智能家居监测与控制系统设计
+          - generic [ref=e94]: 季思尧
+          - generic [ref=e95]: 随着物联网技术的发展,智能家居系统逐渐成为日常生活的一部分,使得居家生活更加便利和舒适。然而,目前的智能家居系统仍然面临一些挑战,如高成本、用户...
+          - generic [ref=e96]: 淮北师范大学 硕士论文 2024年
+        - link "下载:8609 引用:4" [ref=e97] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e98]:
+        - link "一种基于STM32单片机的多功能智能家居控制系统 黄晓斌 随着世界经济的快速发展和人类社会的不断进步,人们的物质条件越来越好,生活水平不断提高,越来越多的科学技术成果融入到人们的日常生活中来,智能家居产... 西安电子科技大学 硕士论文 2021年" [ref=e99] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Dissertation/Article/1021034172.nh.html
+          - generic [ref=e100]: 一种基于STM32单片机的多功能智能家居控制系统
+          - generic [ref=e101]: 黄晓斌
+          - generic [ref=e102]: 随着世界经济的快速发展和人类社会的不断进步,人们的物质条件越来越好,生活水平不断提高,越来越多的科学技术成果融入到人们的日常生活中来,智能家居产...
+          - generic [ref=e103]: 西安电子科技大学 硕士论文 2021年
+        - link "下载:74439 引用:65" [ref=e104] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=e105]:
+        - link "基于STM32的小型智能家居系统设计 宋霞萍 近些年,物联网成为当今学者关注和研究的热点。物联网技术的不断发展为智能家居系统带来了新的概念以及发展,智能家居系统用为物联网的一种重要应用,目前... 中南林业科技大学 硕士论文 2014年" [ref=e106] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Dissertation/Article/1014203666.nh.html
+          - generic [ref=e107]: 基于STM32的小型智能家居系统设计
+          - generic [ref=e108]: 宋霞萍
+          - generic [ref=e109]: 近些年,物联网成为当今学者关注和研究的热点。物联网技术的不断发展为智能家居系统带来了新的概念以及发展,智能家居系统用为物联网的一种重要应用,目前...
+          - generic [ref=e110]: 中南林业科技大学 硕士论文 2014年
+        - link "下载:4698 引用:10" [ref=e111] [cursor=pointer]:
+          - /url: javascript:void(0);
+    - generic [ref=e112] [cursor=pointer]:
+      - text: 点击加载更多
+      - generic [ref=e113]: 
+  - text:        
+  - generic [ref=e114]:
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - generic [ref=e117] [cursor=pointer]: 登录
+        - link "注册" [ref=e118] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/usercenter/passport/register?returnurl=
+      - link "充值" [ref=e119] [cursor=pointer]:
+        - /url: //wap.cnki.net/touch/payment
+    - generic [ref=e120]:
+      - generic [ref=e121]:
+        - link "文献" [ref=e122] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web
+        - link "期刊" [ref=e123] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Journal/Channel/
+        - link "工具书" [ref=e124] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/node/dict/
+        - link "图书" [ref=e125] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/XinKeBook/Channel/
+      - generic [ref=e126]:
+        - link "首页" [ref=e127] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web
+        - link "搜索" [ref=e128] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/web/Home/Search/
+        - link "客户端" [ref=e129] [cursor=pointer]:
+          - /url: //wap.cnki.net/appdownload.html
+        - link "充值" [ref=e130] [cursor=pointer]:
+          - /url: //wap.cnki.net/touch/payment
+        - link "帮助" [ref=e131] [cursor=pointer]:
+          - /url: https://wap.cnki.net/clienthelp.html
+      - generic [ref=e132]:
+        - text: 违法和不良信息举报电话：400-062-8866
+        - text: 举报邮箱：jubao@cnki.net
+      - generic [ref=e133]: ©2026中国知网(CNKI)
+      - generic [ref=e134]: 互联网宗教信息服务许可证：京（2022）0000115

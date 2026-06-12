@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理后台 - 项目</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav-bar">
+      <a href="/" class="logo">&lt;DevBlog /&gt;</a>
+      <div class="nav-links" id="navLinks">
+        <a href="/">网站首页</a>
+        <a href="/admin">仪表盘</a>
+        <a href="/admin/posts">文章</a>
+        <a href="/admin/projects">项目</a>
+        <a href="/admin/messages">留言</a>
+        <a href="/admin/logout">退出</a>
+      </div>
+      <button class="mobile-menu-btn" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>项目管理</h1>
+    </div>
+
+    <h2>添加 / 编辑项目</h2>
+    <form action="/admin/projects/save" method="POST" class="project-form" style="margin-bottom: 40px;">
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+        <div class="form-group">
+          <label for="proj_title">项目名称</label>
+          <input type="text" id="proj_title" name="title" placeholder="新项目名称">
+        </div>
+        <div class="form-group">
+          <label for="proj_sort">排序</label>
+          <input type="number" id="proj_sort" name="sort_order" value="0">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="proj_desc">描述</label>
+        <textarea id="proj_desc" name="description" rows="2" placeholder="项目描述"></textarea>
+      </div>
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+        <div class="form-group">
+          <label for="proj_tech">技术栈（逗号分隔）</label>
+          <input type="text" id="proj_tech" name="tech_stack" placeholder="Node.js, Express, SQLite">
+        </div>
+        <div class="form-group">
+          <label for="proj_url">在线链接</label>
+          <input type="text" id="proj_url" name="url" placeholder="https://...">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="proj_github">GitHub 地址</label>
+        <input type="text" id="proj_github" name="github_url" placeholder="https://github.com/...">
+      </div>
+      <button type="submit" class="btn btn-primary">添加项目</button>
+    </form>
+
+    <h2>已有项目</h2>
+    <table class="data-table">
+      <thead>
+        <tr><th>名称</th><th>技术栈</th><th>排序</th><th>操作</th></tr>
+      </thead>
+      <tbody>
+        <% projects.forEach(function(p) { %>
+          <tr>
+            <td><%= p.title %></td>
+            <td><%= p.tech_stack %></td>
+            <td><%= p.sort_order %></td>
+            <td class="actions-cell">
+              <form action="/admin/projects/delete/<%= p.id %>" method="POST" onsubmit="return confirm('确定删除？')">
+                <button type="submit" class="btn-small btn-danger">删除</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 My Blog.</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

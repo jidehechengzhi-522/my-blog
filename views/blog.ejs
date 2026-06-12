@@ -1,0 +1,27 @@
+﻿<div class="page-header">
+  <h1>博客</h1>
+  <p>记录学习与开发的点滴</p>
+</div>
+
+<div class="post-grid full-width">
+  <% posts.forEach(function(post) { %>
+    <a href="/blog/<%= post.slug %>" class="post-card">
+      <h3><%= post.title %></h3>
+      <p class="post-meta"><%= formatDate(post.created_at) %></p>
+      <p class="post-summary"><%= post.summary %></p>
+      <div class="post-tags">
+        <% (post.tags || '').split(',').filter(Boolean).forEach(function(tag) { %>
+          <span class="tag"><%= tag.trim() %></span>
+        <% }) %>
+      </div>
+    </a>
+  <% }) %>
+</div>
+
+<% if (totalPages > 1) { %>
+  <div class="pagination">
+    <% for (let i = 1; i <= totalPages; i++) { %>
+      <a href="/blog?page=<%= i %>" class="page-btn <%= i === page ? 'active' : '' %>"><%= i %></a>
+    <% } %>
+  </div>
+<% } %>

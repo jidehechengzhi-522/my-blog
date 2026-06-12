@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>管理后台 - 仪表盘</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav-bar">
+      <a href="/" class="logo">&lt;DevBlog /&gt;</a>
+      <div class="nav-links" id="navLinks">
+        <a href="/">网站首页</a>
+        <a href="/admin">仪表盘</a>
+        <a href="/admin/posts">文章</a>
+        <a href="/admin/projects">项目</a>
+        <a href="/admin/messages">留言</a>
+        <a href="/admin/logout">退出</a>
+      </div>
+      <button class="mobile-menu-btn" id="menuToggle">☰</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>仪表盘</h1>
+      <p>欢迎回来，<%= user.displayName %></p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number"><%= postCount %></div>
+        <div class="stat-label">总文章</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number"><%= draftCount %></div>
+        <div class="stat-label">草稿</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number"><%= msgCount %></div>
+        <div class="stat-label">留言</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">最近文章</h2>
+      <table class="data-table">
+        <thead>
+          <tr><th>标题</th><th>状态</th><th>日期</th><th>操作</th></tr>
+        </thead>
+        <tbody>
+          <% recentPosts.forEach(function(p) { %>
+            <tr>
+              <td><%= p.title %></td>
+              <td><span class="status <%= p.published ? 'published' : 'draft' %>"><%= p.published ? '已发布' : '草稿' %></span></td>
+              <td><%= formatDate(p.created_at) %></td>
+              <td><a href="/admin/posts/edit/<%= p.id %>" class="btn-small">编辑</a></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="display:flex; gap: 12px; margin-top: 24px;">
+      <a href="/admin/posts/new" class="btn btn-primary">写新文章</a>
+      <a href="/admin/projects" class="btn btn-outline">管理项目</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 My Blog. Built with Node.js & Express.</p>
+    </div>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>
